@@ -1,0 +1,22 @@
+# Proyecto para Python 3.12. Dependencias directas; no es un bloqueo de versiones.
+
+# Procesamiento y análisis de datos
+numpy
+pandas
+openpyxl
+pyarrow  # Motor para leer y guardar los archivos Parquet del proyecto
+scipy
+
+# Visualización
+matplotlib>=3.10  # Requerido por boxplot(orientation=...) en src/Graficos.py
+seaborn
+dython  # Asociaciones entre variables en el EDA
+
+# Machine learning
+scikit-learn
+joblib
+
+# Notebooks
+jupyter
+ipykernel
+nbformat
